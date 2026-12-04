@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amelia Walter-Dzikowska – biology, quality, cognition</title>
+<meta name="description" content="Amelia Walter-Dzikowska – biolożka zachowania człowieka, liderka QA i badaczka psychologii poznawczej. Prelegentka o soft skills, neuroróżnorodności i ludzkiej stronie AI w IT.">
+<meta property="og:title" content="Amelia Walter-Dzikowska – biology, quality, cognition">
+<meta property="og:description" content="Human behavioural biologist, QA lead and cognitive psychology researcher. Speaker on soft skills, neurodiversity and the human side of AI in tech.">
+<meta property="og:url" content="https://amelia.qa/">
+<meta property="og:image" content="https://amelia.qa/assets/amelia-speaking.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231f2d4f'/><text x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23f6f3ee' text-anchor='middle'>A</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f5f1; --surface:#ffffff; --ink:#1b2033; --muted:#5d6377;
+    --navy:#1f2d4f; --navy-soft:#e6e9f1; --line:#e3e0da; --warm:#b9805a; --warm-soft:#f3e8df;
+    --radius:14px; --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  a{color:var(--navy)}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--warm);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.top{position:sticky;top:0;z-index:10;background:rgba(247,245,241,.92);backdrop-filter:blur(8px)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px;text-decoration:none;color:var(--ink)}
+  .logo span{color:var(--warm)}
+  nav{display:flex;gap:22px;align-items:center}
+  nav a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500}
+  nav a:hover{color:var(--navy)}
+  .lang{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px;display:flex;gap:2px}
+  .lang button{border:0;background:transparent;font:600 13px Inter,sans-serif;padding:4px 10px;border-radius:999px;cursor:pointer;color:var(--muted)}
+  .lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
+
+  .hero{padding:64px 0 72px}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .95fr;gap:56px;align-items:center}
+  .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--warm);font-weight:600;margin-bottom:16px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(36px,5vw,56px);line-height:1.1;letter-spacing:-.01em;margin-bottom:22px}
+  h1 em{font-style:normal;color:var(--navy)}
+  .lead{font-size:19px;color:var(--muted);max-width:36em;margin-bottom:30px}
+  .lead br{display:block;content:"";margin-top:10px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--navy)}
+  .btn.primary{background:var(--navy);color:#fff}
+  .btn.primary:hover{background:#16203a}
+  .btn.ghost{color:var(--navy)}
+  .btn.ghost:hover{background:var(--navy-soft)}
+  .photo img{width:100%;height:auto;display:block;border-radius:var(--radius);box-shadow:0 24px 60px -28px rgba(31,45,79,.5)}
+  .photo figcaption{font-size:11px;letter-spacing:.04em;color:#9a9eab;margin-top:6px;text-align:right}
+
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:34px;line-height:1.2;margin-bottom:12px}
+  .sub{color:var(--muted);max-width:42em;margin-bottom:44px;font-size:18px}
+
+  /* three faces */
+  .faces{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+  .face{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;position:relative}
+  .face .num{font-family:Fraunces,serif;font-size:15px;color:var(--warm);font-weight:600;letter-spacing:.06em}
+  .face .ic{width:48px;height:48px;border-radius:12px;background:var(--navy-soft);color:var(--navy);display:grid;place-items:center;margin:14px 0 18px}
+  .face h3{font-size:19px;line-height:1.3;margin-bottom:10px}
+  .face p{color:var(--muted);font-size:15.5px}
+  .face.join{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy) inset}
+  .face.join .ic{background:var(--navy);color:#fff}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .tags span{font-size:12.5px;font-weight:500;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+  .flow{display:flex;align-items:center;justify-content:center;gap:12px;margin:28px 0 0;color:var(--muted);font-size:14.5px;flex-wrap:wrap;text-align:center}
+  .flow b{color:var(--ink);font-weight:600}
+  .flow .arr{color:var(--warm);font-weight:600}
+
+  /* speaker band */
+  .band{margin-top:20px;background:var(--warm-soft);border-radius:var(--radius);padding:30px 32px;display:grid;grid-template-columns:auto 1fr 300px;gap:28px;align-items:center}
+  .band img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 18px 40px -22px rgba(90,60,40,.55)}
+  .band figcaption{font-size:11px;letter-spacing:.04em;color:#a48c7c;margin-top:6px;text-align:right}
+  .band > .ic{align-self:start;margin-top:4px}
+  .band .ic{width:48px;height:48px;border-radius:12px;background:#fff;color:var(--warm);display:grid;place-items:center}
+  .band h3{font-size:19px;margin-bottom:8px}
+  .band p{color:#5a4a3f;font-size:15.5px}
+  .band .talks{margin-top:18px}
+
+  /* research */
+  .research{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .research p{margin-bottom:16px}
+  .research p.muted{color:var(--muted)}
+  .rlist{list-style:none;display:grid;gap:14px}
+  .rlist li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .rlist li b{display:block;font-size:16px;margin-bottom:2px}
+  .rlist li span{color:var(--muted);font-size:15px}
+
+  /* contact */
+  .contact{background:var(--navy);color:#eef0f6;border-radius:20px;padding:48px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+  .contact h2{color:#fff}
+  .contact p{color:#c7cce0}
+  .links{display:flex;flex-direction:column;gap:10px}
+  .links a{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#fff;text-decoration:none;padding:13px 18px;border:1px solid rgba(255,255,255,.18);border-radius:12px;font-weight:500}
+  .links a:hover{background:rgba(255,255,255,.08)}
+  .links a small{color:#aab2cc;font-weight:400}
+
+  footer{padding:36px 0 48px;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+  details.egg summary{list-style:none;cursor:pointer;color:#a6a9b5;font-size:13px}
+  details.egg summary::-webkit-details-marker{display:none}
+  details.egg summary:hover{color:var(--warm)}
+  details.egg p{margin-top:8px;color:var(--muted);max-width:28em}
+
+  [data-lang]{display:none}
+  html[lang="pl"] [data-lang="pl"], html[lang="en"] [data-lang="en"]{display:revert}
+
+  @media (max-width:900px){
+    .hero .wrap,.contact,.research{grid-template-columns:1fr}
+    .faces{grid-template-columns:1fr}
+    .photo{max-width:420px}
+    nav a.nl{display:none}
+    .contact{padding:32px}
+    .hero{padding:36px 0 56px}
+    .band{grid-template-columns:1fr}
+    .band figure{max-width:340px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">amelia<span>.qa</span></a>
+    <nav aria-label="Menu">
+      <a class="nl" href="#o-mnie"><span data-lang="pl">O mnie</span><span data-lang="en">About</span></a>
+      <a class="nl" href="#badania"><span data-lang="pl">Badania</span><span data-lang="en">Research</span></a>
+      <a class="nl" href="#kontakt"><span data-lang="pl">Kontakt</span><span data-lang="en">Contact</span></a>
+      <div class="lang" role="group" aria-label="Język / Language">
+        <button type="button" data-set="pl" aria-pressed="true">PL</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow"><span data-lang="pl">Jakość oprogramowania · psychologia poznawcza</span><span data-lang="en">Software quality · cognitive psychology</span></p>
+        <h1>
+          <span data-lang="pl">Amelia Walter‑Dzikowska. Badam, jak <em>ludzie</em> myślą i działają w&nbsp;cyfrowym świecie.</span>
+          <span data-lang="en">Amelia Walter‑Dzikowska. I study how <em>people</em> think and work in digital environments.</span>
+        </h1>
+        <p class="lead">
+          <span data-lang="pl">Biolożka zachowania człowieka, od około dekady w IT jako specjalistka i liderka quality assurance, dziś także badaczka psychologii poznawczej.<br>Łączę wiedzę o biologicznych podstawach zachowania z praktyką z dużych, międzynarodowych projektów.<br>Kładę akcent na to, jak cyfryzacja i AI kształtują biznes i życie codzienne.</span>
+          <span data-lang="en">Human behavioural biologist, around a decade in tech as a quality assurance specialist and lead, and now a cognitive psychology researcher.<br>I bring together the biological basis of behaviour and hands‑on experience from large international projects.<br>My focus is on how digitalisation and AI shape business and everyday life.</span>
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#kontakt"><span data-lang="pl">Porozmawiajmy</span><span data-lang="en">Let's talk</span> →</a>
+          <a class="btn ghost" href="#badania"><span data-lang="pl">Moje badania</span><span data-lang="en">My research</span></a>
+          <a class="btn ghost" href="https://www.youtube.com/playlist?list=PLW8GyNPYjCJsDM7Lf-zV7PQmBTw2lxu4u" target="_blank" rel="noopener">▶ <span data-lang="pl">Moje wystąpienia</span><span data-lang="en">My talks</span></a>
+        </div>
+      </div>
+      <figure class="photo">
+        <img src="assets/amelia-speaking.jpg" width="1000" height="1104" alt="Amelia Walter-Dzikowska podczas wystąpienia na konferencji / Amelia Walter-Dzikowska speaking at a conference">
+        <figcaption>WDI 2026</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="o-mnie">
+    <div class="wrap">
+      <h2><span data-lang="pl">Jeden życiorys, trzy perspektywy</span><span data-lang="en">One path, three perspectives</span></h2>
+      <p class="sub">
+        <span data-lang="pl">Każdy etap dokłada coś do następnego: biologia daje rozumienie mechanizmów, IT – praktykę i kontekst, a badania spinają jedno z drugim.</span>
+        <span data-lang="en">Each stage feeds the next: biology brings an understanding of mechanisms, tech brings practice and context, and research ties the two together.</span>
+      </p>
+      <div class="faces">
+        <article class="face">
+          <span class="num">01</span>
+          <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3c0 6 16 6 16 12s-16 0-16 6"/><path d="M20 3c0 6-16 6-16 12s16 0 16 6"/><path d="M7 6h10M7 18h10M9 12h6"/></svg></div>
+          <h3><span data-lang="pl">Biolożka zachowania człowieka</span><span data-lang="en">Human behavioural biologist</span></h3>
+          <p><span data-lang="pl">Specjalizacja w biologicznych podstawach zachowania – skąd biorą się nasze reakcje, uwaga i sposoby przetwarzania informacji.</span><span data-lang="en">Specialised in the biological basis of behaviour – where our reactions, attention and ways of processing information come from.</span></p>
+          <div class="tags"><span data-lang="pl">Biologia człowieka</span><span data-lang="en">Human biology</span><span data-lang="pl">Zachowanie</span><span data-lang="en">Behaviour</span></div>
+        </article>
+        <article class="face">
+          <span class="num">02</span>
+          <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></div>
+          <h3><span data-lang="pl">Około dekady w IT</span><span data-lang="en">Around a decade in tech</span></h3>
+          <p><span data-lang="pl">Zapewnianie jakości oprogramowania (QA) – od testów po prowadzenie zespołów. Do tego mocne kompetencje w komunikacji cyfrowej i międzykulturowej, zdobyte w międzynarodowych projektach. Poliglotka – posługuję się biegle trzema językami obcymi (angielski, francuski, włoski).</span><span data-lang="en">Software quality assurance – from testing to leading teams. Plus strong digital and intercultural communication skills, built on international projects. A polyglot – native Polish speaker, fluent in English, French and Italian.</span></p>
+          <div class="tags"><span>Quality assurance</span><span>Team lead</span><span data-lang="pl">Komunikacja międzykulturowa</span><span data-lang="en">Intercultural communication</span><span data-lang="pl">EN · FR · IT</span><span data-lang="en">PL (native) · EN · FR · IT</span></div>
+        </article>
+        <article class="face join">
+          <span class="num">03</span>
+          <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 0 7 4.5v.5a3 3 0 0 0-2 5 3 3 0 0 0 1 5 3 3 0 0 0 3.5 4.5A2.5 2.5 0 0 0 12 19V4.5A2.5 2.5 0 0 0 9.5 2z"/><path d="M14.5 2A2.5 2.5 0 0 1 17 4.5v.5a3 3 0 0 1 2 5 3 3 0 0 1-1 5 3 3 0 0 1-3.5 4.5A2.5 2.5 0 0 1 12 19"/></svg></div>
+          <h3><span data-lang="pl">Badaczka psychologii poznawczej</span><span data-lang="en">Cognitive psychology researcher</span></h3>
+          <p><span data-lang="pl">Badam komunikację zapośredniczoną komputerowo (CMC) i interakcje człowieka ze środowiskami cyfrowymi – korzystając jednocześnie z wiedzy biologicznej i doświadczenia z IT.</span><span data-lang="en">I research computer‑mediated communication (CMC) and human interaction with digital environments – drawing on both biological knowledge and tech experience.</span></p>
+          <div class="tags"><span>CMC</span><span>HCI</span><span data-lang="pl">Obciążenie poznawcze</span><span data-lang="en">Cognitive load</span></div>
+        </article>
+      </div>
+      <p class="flow" aria-hidden="true">
+        <b data-lang="pl">biologia</b><b data-lang="en">biology</b> <span class="arr">+</span>
+        <b>IT</b> <span class="arr">→</span>
+        <b data-lang="pl">badania nad człowiekiem w środowiskach cyfrowych</b><b data-lang="en">research on people in digital environments</b>
+      </p>
+
+      <div class="band">
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg></div>
+        <div>
+          <h3><span data-lang="pl">Na scenie i poza nią</span><span data-lang="en">On stage and beyond</span></h3>
+          <p><span data-lang="pl">Prelegentka na kilkudziesięciu wydarzeniach. Mówię głównie o soft skills w IT, neuroróżnorodności i międzyludzkich aspektach wdrażania AI w organizacjach IT. Mam też doświadczenie jako trenerka na kursach automatyzacji testów (CNiB Żak). Angażuję się w szerzenie wiedzy o autyzmie i ADHD – także jako Dzika Jakość.</span><span data-lang="en">Speaker at dozens of events, mostly on soft skills in tech, neurodiversity and the human side of adopting AI in tech organisations. I also have experience as a trainer on test automation courses (CNiB Żak). I'm involved in spreading knowledge about autism and ADHD – also as Dzika Jakość (Wild Quality).</span></p>
+          <a class="btn primary talks" href="https://www.youtube.com/playlist?list=PLW8GyNPYjCJsDM7Lf-zV7PQmBTw2lxu4u" target="_blank" rel="noopener">▶ <span data-lang="pl">Portfolio wystąpień – playlista</span><span data-lang="en">Talks portfolio – playlist</span></a>
+        </div>
+        <figure>
+          <img src="assets/amelia-robot.jpg" width="760" height="1000" loading="lazy" alt="Amelia Walter-Dzikowska z robotem na konferencji o człowieku i technologii / Amelia Walter-Dzikowska with a robot at a human-and-tech conference">
+          <figcaption>HumanTech Summit 2026</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="badania">
+    <div class="wrap">
+      <div class="research">
+        <div>
+          <h2><span data-lang="pl">Kariera naukowa</span><span data-lang="en">Academic work</span></h2>
+          <p><span data-lang="pl">Moje badania dotyczą tego, jak ludzie komunikują się i uczą za pośrednictwem technologii – i ile wysiłku poznawczego ich to kosztuje. Szczególnie interesuje mnie, jak środowiska cyfrowe – zarówno te do nauki online, jak i do pracy zdalnej i hybrydowej – mogą lepiej odpowiadać na potrzeby osób neuroatypowych, także w codziennej komunikacji w zespołach.</span><span data-lang="en">My research looks at how people communicate and learn through technology – and how much cognitive effort that costs them. I'm especially interested in how digital environments – both for online learning and for remote and hybrid work – can better meet the needs of neurodivergent people, including in everyday team communication.</span></p>
+          <p class="muted"><span data-lang="pl">Wykształcenie: magisterium z biologii człowieka (Uniwersytet Wrocławski), obecnie doktorat z obszaru psychologii poznawczej (Federacja Naukowa WSB-Merito).</span><span data-lang="en">Education: MSc in human biology (University of Wroclaw), currently a PhD in cognitive psychology (Federacja Naukowa WSB-Merito).</span></p>
+          <a class="btn ghost" href="https://www.researchgate.net/profile/Amelia-Walter-Dzikowska" target="_blank" rel="me noopener">ResearchGate ↗</a>
+        </div>
+        <ul class="rlist">
+          <li><b><span data-lang="pl">Komunikacja zapośredniczona komputerowo</span><span data-lang="en">Computer‑mediated communication</span></b><span><span data-lang="pl">Jak technologia zmienia to, jak się rozumiemy.</span><span data-lang="en">How technology changes the way we understand each other.</span></span></li>
+          <li><b><span data-lang="pl">Interakcja człowiek–środowisko cyfrowe</span><span data-lang="en">Human–digital environment interaction</span></b><span><span data-lang="pl">Projektowanie, które uwzględnia realne ograniczenia uwagi i pamięci.</span><span data-lang="en">Design that accounts for the real limits of attention and memory.</span></span></li>
+          <li><b><span data-lang="pl">Obciążenie poznawcze i neuroróżnorodność</span><span data-lang="en">Cognitive load and neurodiversity</span></b><span><span data-lang="pl">Nauka online dla osób neuroatypowych – ile wysiłku kosztuje i jak go zmniejszyć.</span><span data-lang="en">Online learning for neurodivergent people – what it costs cognitively and how to lower that cost.</span></span></li>
+          <li><b><span data-lang="pl">Neuroróżnorodność w pracy zdalnej i hybrydowej</span><span data-lang="en">Neurodiversity in remote and hybrid work</span></b><span><span data-lang="pl">Jak komunikują się osoby neuroatypowe w rozproszonych zespołach i co im w tym pomaga.</span><span data-lang="en">How neurodivergent people communicate in distributed teams – and what helps.</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2><span data-lang="pl">Napisz do mnie</span><span data-lang="en">Get in touch</span></h2>
+          <p><span data-lang="pl">Wystąpienie, szkolenie, współpraca badawcza albo rozmowa o jakości i ludziach w IT – chętnie.</span><span data-lang="en">A talk, a training, a research collaboration or a chat about quality and people in tech – happy to hear from you.</span></p>
+        </div>
+        <div class="links">
+          <a href="mailto:dzikajakosc@gmail.com">E‑mail <small>dzikajakosc@gmail.com</small></a>
+          <a href="https://www.linkedin.com/in/ameliawalter" rel="me noopener" target="_blank">LinkedIn <small>↗</small></a>
+          <a href="https://www.researchgate.net/profile/Amelia-Walter-Dzikowska" rel="me noopener" target="_blank">ResearchGate <small>↗</small></a>
+          <a href="https://www.youtube.com/playlist?list=PLW8GyNPYjCJsDM7Lf-zV7PQmBTw2lxu4u" rel="noopener" target="_blank"><span data-lang="pl">Wystąpienia – playlista</span><span data-lang="en">Talks – playlist</span> <small>↗</small></a>
+          <a href="https://www.youtube.com/@DZIKAJAKOSC" rel="me noopener" target="_blank">YouTube · Dzika Jakość <small>↗</small></a>
+          <a href="https://www.instagram.com/dzikajakosc" rel="me noopener" target="_blank">Instagram · @dzikajakosc <small>↗</small></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Amelia Walter‑Dzikowska · <span data-lang="pl">Wrocław</span><span data-lang="en">Wrocław, Poland</span></span>
+    <details class="egg">
+      <summary><span data-lang="pl">psst…</span><span data-lang="en">psst…</span></summary>
+      <p><span data-lang="pl">🐈 Poza badaniami i testami: kocham koty i saunowanie. Najlepsze pomysły przychodzą w 90°C – albo z kotem na kolanach.</span><span data-lang="en">🐈 Beyond research and testing: I love cats and sauna sessions. The best ideas come at 90°C – or with a cat on my lap.</span></p>
+    </details>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('.lang button');
+  function set(l){
+    root.lang=l;
+    btns.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.set===l?'true':'false')});
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  var saved=null; try{saved=localStorage.getItem('lang')}catch(e){}
+  set(saved||((navigator.language||'').toLowerCase().indexOf('pl')===0?'pl':'en'));
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+  document.getElementById('y').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
