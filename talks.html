@@ -163,6 +163,10 @@
   .page-hero h1{font-size:clamp(34px,4.6vw,52px)}
   .back{display:inline-block;margin-bottom:22px;color:var(--muted);text-decoration:none;font-size:15px}
   .back:hover{color:var(--navy)}
+  .ph-grid{display:grid;grid-template-columns:1.35fr .75fr;gap:48px;align-items:center}
+  .ph-grid > *{min-width:0}
+  .ph-photo img{width:100%;height:auto;display:block;border-radius:var(--radius);box-shadow:0 24px 60px -28px rgba(31,45,79,.5)}
+  .ph-photo figcaption{font-size:11px;letter-spacing:.04em;color:#9a9eab;margin-top:6px;text-align:right}
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 8px}
   .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
   .stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:30px;line-height:1.1;color:var(--navy)}
@@ -192,6 +196,8 @@
   .invite{margin:24px 0 72px}
   @media (max-width:900px){
     .stats{grid-template-columns:1fr 1fr}
+    .ph-grid{grid-template-columns:1fr;gap:28px}
+    .ph-photo{max-width:380px}
     .year{grid-template-columns:1fr;gap:8px}
     .yh{position:static}
     .ev{grid-template-columns:1fr;gap:8px}
@@ -221,6 +227,8 @@
 <main id="top">
   <div class="page-hero">
     <div class="wrap">
+     <div class="ph-grid">
+     <div>
       <a class="back" href="index.html#wystapienia">← <span data-lang="pl">Strona główna</span><span data-lang="en">Home</span></a>
       <p class="eyebrow"><span data-lang="pl">Portfolio wystąpień</span><span data-lang="en">Speaking portfolio</span></p>
       <h1><span data-lang="pl">Wystąpienia na konferencjach i meetupach</span><span data-lang="en">Conference and meetup talks</span></h1>
@@ -229,6 +237,12 @@
         <a class="btn primary" href="mailto:amelia.a.walter@gmail.com?subject=Zaproszenie%20na%20wyst%C4%85pienie%20%2F%20Speaking%20invitation"><span data-lang="pl">Zaproś mnie na wydarzenie</span><span data-lang="en">Invite me to speak</span> →</a>
         <a class="btn ghost" href="https://www.youtube.com/playlist?list=PLW8GyNPYjCJsDM7Lf-zV7PQmBTw2lxu4u" target="_blank" rel="noopener">▶ <span data-lang="pl">Playlista z nagraniami</span><span data-lang="en">Recordings playlist</span></a>
       </div>
+     </div>
+     <figure class="ph-photo">
+       <img src="assets/amelia-beyondcode.jpg" width="900" height="1243" alt="Amelia Walter-Dzikowska na scenie Beyond Code 2026 przed slajdem „Czy AI odbiera nam siebie nawzajem?” / Amelia Walter-Dzikowska on stage at Beyond Code 2026">
+       <figcaption>Beyond Code 2026</figcaption>
+     </figure>
+     </div>
       <div class="stats">
         <div class="stat"><b>28</b><span><span data-lang="pl">wystąpień</span><span data-lang="en">talks and sessions</span></span></div>
         <div class="stat"><b>2022–2026</b><span><span data-lang="pl">lata na scenie</span><span data-lang="en">years on stage</span></span></div>
