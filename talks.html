@@ -135,6 +135,14 @@
   .theme .sun{display:none}
   html[data-theme="dark"] .theme .sun{display:block}
   html[data-theme="dark"] .theme .moon{display:none}
+  .contact > *, .research > *, .hero .wrap > *, .band > *, .face, .ev > *{min-width:0}
+  .links a{flex-wrap:wrap;row-gap:2px}
+  .links a small{overflow-wrap:anywhere;text-align:right}
+  @media (max-width:480px){
+    .contact{padding:26px 20px;gap:28px}
+    .links a{padding:12px 14px}
+    .links a small{text-align:left}
+  }
   [id]{scroll-margin-top:80px}
   [data-lang]{display:none}
   html[lang="pl"] [data-lang="pl"], html[lang="en"] [data-lang="en"]{display:revert}
